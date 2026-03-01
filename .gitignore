@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
+.eggs/
+.DS_Store
+Description:
+
+Minimal Python SDK for the Umarise Core v1 origin attestation API. Zero dependencies. Python 3.8+.
+Commit nu, en voeg daarna .gitignore apart toe via Add file → Create new file, naam .gitignore, inhoud:
+
